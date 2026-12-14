@@ -1,0 +1,18 @@
+⏺ Updated the import script and reran the check against the staging copy.
+
+⏺ Bash(node check.js)
+  ⎿  12 rows match, 0 differ
+
+⏺ Everything reconciles. The only open question is whether the archived
+  rows should count toward the monthly total or sit in their own table.
+  Want me to write the report?
+
+✻ Burning… (3m 40s · ↓ 22.9k tokens)
+  ⎿  Tip: Use /btw to ask a side question without interrupting Claude
+
+──────────────────────────────────────────────────────────────────────────
+ Inventory platform setup ─
+❯ 
+──────────────────────────────────────────────────────────────────────────
+  Opus 5.5 · main · $18.42 · 41% context
+  ⏵⏵ auto mode on · 1 shell · ⧉ 10 · enter to view artifacts

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>com.kobepmiller.bonfire</string>
+  <key>CFBundleName</key><string>Bonfire</string>
+  <key>CFBundleDisplayName</key><string>Bonfire</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>0.10.0</string>
+  <key>CFBundleVersion</key><string>15</string>
+  <key>CFBundleExecutable</key><string>Bonfire</string>
+  <key>CFBundleIconFile</key><string>Bonfire.icns</string>
+  <key>LSMinimumSystemVersion</key><string>13.5</string>
+  <key>LSUIElement</key><true/>
+</dict>
+</plist>
