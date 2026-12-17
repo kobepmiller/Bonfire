@@ -2,6 +2,8 @@
 
 Watch your local Claude Code and Codex sessions feed a campfire in the terminal or a 3D browser scene. The fire responds to current spend. Follow the coins and bills from each labeled session, or click a lantern to open that session beside the fire in the same tab.
 
+![Bonfire at full heat: four labeled sessions throw coins and bills into a campfire by a lake at night, with the session table open](images/fire.jpg)
+
 ## Start on a Mac
 
 Unzip the Apple silicon build and open **Bonfire Web.command** for the 3D browser scene or **Bonfire.app** for the terminal on macOS 13.5 or later. The terminal build opens a new Ghostty window if installed, or uses Terminal. The download includes its own Node runtime. The local development build uses an ad hoc signature and has no Apple notarization. macOS may block a downloaded copy.
@@ -36,6 +38,8 @@ Run `bonfire` in Ghostty or kitty, then press **n** or click the **+** lantern. 
 2. Hover over a lantern or a row in **s** for 400 ms to read the session. The card opens at the latest message. Scroll anywhere on it, including the header and border. The card closes 300 ms after you leave it or the lantern. Hovering leaves keyboard focus where it is.
 3. Press **r** or click **Write a reply** to type on the card. **Enter** sends, **Shift+Enter** adds a line and **Esc** cancels. The card stays open while you type. Click the lantern itself to open or swap the full session beside the fire.
 4. Click empty space in the fire to give it keyboard focus, then press **x** to hide the panel. Click the lantern again to bring the session back. From the source folder, `node split.mjs close` also hides the panel.
+
+![A session card over the fire: a Claude session waiting for a reply shows its recent prompts and answers, with quick keys and Write a reply at the bottom](images/session-card.jpg)
 
 Every card shows the last 30 prompts and replies from the session’s own transcript, oldest first. Prompts are dimmed and wrap under the first word. Assistant messages wrap in full. Consecutive tool calls share a single dim line with their names and counts. When you scroll up, the border tracks your position and **new below** appears if more messages arrive. Press **End** over the card to follow the latest messages again.
 
@@ -79,6 +83,10 @@ Playback runs on a historical clock. Press **s** in the terminal to see the loca
 ## Use it
 
 The terminal opens with the campfire filling the window. Click **1h**, **6h** or **24h** at the top right or press **1**, **2** or **3**. The highlighted button selects the time window. The in-scene counter shows the window total, even when you focus on one session. Press **s** for the session table or **?** for the controls. Press the same key again or Escape to close the overlay. Both overlays leave the scene and its animation in place.
+
+The fire tracks what your sessions spend right now, not the window total. With one session spending $0.20 a minute, it burns down to embers.
+
+![The same scene with one session spending $0.20 a minute: the fire has burned down to glowing logs and a single flame](images/ember.jpg)
 
 | Key | Action |
 | --- | --- |
@@ -150,6 +158,8 @@ Lantern names have room for up to 22 characters and an ellipsis marks a shortene
 Dollar totals are estimates at standard API list prices. Subscription plans, discounts and special processing tiers can change actual charges. The bundled rate table lives in `usage.mjs`. See [OpenAI pricing](https://developers.openai.com/api/docs/pricing) and [GPT-6.3 Astra pricing](https://developers.openai.com/api/docs/models/gpt-6.3-astra). Unknown models still appear with token counts. A star marks a partial estimate. Unpriced calls are excluded from dollars.
 
 ## Render review frames
+
+The pictures in this README are review frames of sample sessions, made with `node tools/render-review.mjs --sessions --size=1504x867 inferno ember` and `node tools/render-review.mjs --cards --size=1504x867 hosted-card`, then saved as JPEG.
 
 On macOS with Xcode Command Line Tools, run `node tools/render-review.mjs` from the project folder. It uses synthetic sessions, the app’s WebGL draw calls and the terminal overlay. It translates those calls for an offscreen OpenGL 4.1 software framebuffer and Core Graphics. No browser, window, local session data or network access is needed. The native renderer can take several minutes. Font rasterization and shading can vary slightly in Chromium.
 
